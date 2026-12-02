@@ -1,0 +1,11 @@
+# Ændringslog
+
+## 2. december 2026 · M0
+
+- Gennemgået udviklingspakken, fastlagt `ttcraftdk` som GitHub-ejer og initialiseret lokal `main`.
+- Tilføjet `.gitignore`, Issue-kladder og en CI-plan med særskilt manuel Pages-udgivelse.
+- Opdateret M0-status og kontrolleret bølgetabellens totaler.
+
+## Dokumentpakke 1.0
+
+Dokumentpakke 1.0: samler godkendte beslutninger for Fluejæger og erstatter FlyHunt. Ikke en spilversion.
